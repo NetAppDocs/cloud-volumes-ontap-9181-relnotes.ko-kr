@@ -1,0 +1,85 @@
+---
+sidebar: sidebar 
+permalink: reference-new.html 
+keywords: 'what"s new, new, features, release notes, enhancements' 
+summary: Cloud Volumes ONTAP 9.18.1에는 새로운 기능 향상이 포함되어 있습니다. 
+---
+= Cloud Volumes ONTAP 9.18.1의 새로운 기능
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+이제 Cloud Volumes ONTAP 9.18.1을 배포 및 업그레이드할 수 있습니다. NetApp Console에서 이번 릴리스의 기본 버전과 배포 및 업그레이드에 사용 가능한 최신 패치 버전을 확인할 수 있습니다.
+
+최신 버전의 NetApp Console에 도입된 Cloud Volumes ONTAP 기능에 대해 알아보려면 새로운 기능 https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html["Cloud Volumes ONTAP"^]을 참조하십시오.
+
+
+
+[[9-18-1-p2-30-april-2026]]
+== 9.18.1 P2 (2026년 4월 30일)
+
+Cloud Volumes ONTAP 9.18.1 P2 패치가 이제 AWS, Azure 및 Google Cloud에 배포 및 업그레이드할 수 있게 되었습니다. 콘솔에서 기존 시스템을 이 패치 릴리스로 업그레이드하라는 메시지가 표시됩니다.
+
+
+NOTE: AWS의 경우 Cloud Volumes ONTAP 9.18.1 P2가 배포 및 업그레이드를 위한 표준 버전입니다. 9.18.1보다 낮은 버전이나 패치는 지원되지 않습니다.
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P2["P2 패치에서 수정된 버그 목록을 확인하십시오"^](NetApp Support Site 로그인 필요).
+
+
+
+[[9-18-1-p1-31-march-2026]]
+== 9.18.1 P1 (2026년 3월 31일)
+
+Cloud Volumes ONTAP 9.18.1 P1 패치를 이제 Azure 및 Google Cloud에서 배포 및 업그레이드할 수 있습니다. 콘솔에서 기존 시스템을 이 패치 릴리스로 업그레이드하라는 메시지가 표시됩니다.
+
+
+NOTE: 이 버전은 AWS에 배포 및 업그레이드할 수 없습니다.
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P1["P1 패치에서 수정된 버그 목록을 확인하십시오"^](NetApp Support Site 로그인 필요).
+
+
+
+[[9-18-1-ga-10-february-2026]]
+== 9.18.1 GA(2026년 2월 10일)
+
+Cloud Volumes ONTAP 9.18.1 정식 버전이 Microsoft Azure 및 Google Cloud에 배포 및 업그레이드할 수 있게 되었습니다.
+
+
+NOTE: 이 버전은 Amazon Web Services(AWS)에 배포 및 업그레이드할 수 없습니다.
+
+
+
+[[upgrade-notes]]
+== 업그레이드 참고 사항
+
+이 릴리스로 업그레이드하는 방법에 대해 자세히 알아보려면 이 안내문을 읽어보십시오.
+
+
+
+[[how-to-upgrade]]
+=== 업그레이드 방법
+
+Cloud Volumes ONTAP 업그레이드는 Console에서 완료해야 합니다. System Manager 또는 CLI를 사용하여 Cloud Volumes ONTAP을 업그레이드하지 마십시오. 이렇게 하면 시스템 안정성에 영향을 미칠 수 있습니다.
+
+link:http://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-updating-ontap-cloud.html["Console에서 알림이 표시되면 업그레이드하는 방법을 알아보십시오"^].
+
+
+
+[[supported-upgrade-path]]
+=== 지원되는 업그레이드 경로
+
+AWS, Azure 및 Google Cloud에서 9.17.1 P1 이상 패치가 적용된 Cloud Volumes ONTAP을 9.18.1로 업그레이드할 수 있습니다. 콘솔에서 업그레이드 대상 Cloud Volumes ONTAP 시스템을 이 릴리스로 업그레이드하라는 메시지가 표시됩니다.
+
+
+
+[[downtime]]
+=== 다운타임
+
+* 단일 노드 시스템 업그레이드는 최대 25분 동안 시스템을 오프라인 상태로 전환하며, 이 시간 동안 I/O가 중단됩니다.
+* HA 쌍 업그레이드는 서비스 중단 없이 진행되며 I/O는 중단되지 않습니다. 이러한 무중단 업그레이드 프로세스 동안 각 노드는 동시에 업그레이드되어 클라이언트에 대한 I/O 서비스를 지속적으로 제공합니다.
+
