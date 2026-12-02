@@ -975,4 +975,10 @@
   <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAP 시스템의 경우 Console에서 이 핫픽스로 업그레이드하라는 메시지가 표시될 수 있습니다. 하지만 이 핫픽스는 Console 에이전트 버전이 4.12.0 이상인 경우에만 지원됩니다. Console 에이전트 버전이 4.12.0 이전인 경우 해당 메시지를 무시하십시오.</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 에이전트 4.12.0</block>
   <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
+  <block id="1648646256ac3203b40c3c723b0ef857" category="section-title">9.18.1 P9 (2026년 11월 30일)</block>
+  <block id="f665a4c77e40d3ab0cf141631a30cbf0" category="paragraph">Cloud Volumes ONTAP 9.18.1 P9 패치가 이제 AWS, Azure 및 Google Cloud에 배포 및 업그레이드할 수 있게 되었습니다. 콘솔에서 기존 시스템을 이 패치 릴리스로 업그레이드하라는 메시지가 표시됩니다.</block>
+  <block id="4b99ccc66c896711e2667fd1c7cc5a70" category="inline-link-macro">P9 패치에서 수정된 버그 목록을 확인하십시오</block>
+  <block id="c1889df25d79fa016596e29cad1a4c88" category="paragraph"><block ref="42fdf0b515afe67838c0d9e641819791" category="inline-link-macro-rx"></block>(NetApp Support Site 로그인 필요).</block>
+  <block id="e02e89f712d7dd2cb50ea3f0155fe99e" category="section-title">9.18.1P8HF2 (2026년 11월 30일)</block>
+  <block id="a0009fcc6ba7a5617d6f8a0e7ac01573" category="paragraph">이제 모든 클라우드 제공업체의 Cloud Volumes ONTAP에서 9.18.1P8HF2 패치를 사용할 수 있습니다. 이 패치는 9.18.1용 ONTAP 핫픽스와 호환됩니다.</block>
 </blocks>
